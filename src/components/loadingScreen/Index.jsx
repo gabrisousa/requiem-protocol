@@ -12,7 +12,7 @@ function LoadingScreen() {
 
       <Logo>
         <img
-          src="/public/Favicon.png"
+          src="/favicon.png"
           alt="Umbrella Logo"
         />
 
